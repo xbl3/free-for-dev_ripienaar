@@ -768,6 +768,7 @@ Table of Contents
    * [zenhub.io](https://www.zenhub.io/) — The only project management solution inside GitHub. Free for public repos, OSS and nonprofit organizations
    * [zepel.io](https://zepel.io/) - The project management tool that lets you plan features, collaborate across disciplines, and build software together. Free up to 5 members. No feature restrictions.
    * [zenkit.com](https://zenkit.com) — Project management and collaboration tool. Free for up to 5 members, 5 GB attachments.
+* [Feedvote](https://feedvote.app) - Free tier for public feedback boards, roadmaps, and changelogs with 2-way GitHub/Linear/Jira sync.
 
 ## Storage and Media Processing
 
